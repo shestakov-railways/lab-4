@@ -1,0 +1,4 @@
+MODEL: mistral:7b
+TIME_SEC: 12.629
+
+The sky appears blue due to a phenomenon called Rayleigh scattering. When sunlight reaches Earth's atmosphere, it is made up of different colors, each with varying wavelengths. Shorter wavelengths like violet and blue light are scattered in all directions more than longer wavelengths such as red, orange, and yellow because they interact more strongly with the air molecules (mainly nitrogen and oxygen). The sun appears white to us due to its intense light that combines all these colors. However, as sunlight travels through Earth's atmosphere, the blue and violet light are scattered in every direction, which we perceive as a blue sky during a clear day. Additionally, our eyes are more sensitive to blue light and have a higher concentration of blue-sensitive cones compared to violet-sensitive ones, making us see the sky as blue rather than violet.

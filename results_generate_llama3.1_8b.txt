@@ -1,0 +1,4 @@
+MODEL: llama3.1:8b
+TIME_SEC: 12.040
+
+The sky appears blue because of a phenomenon called scattering, where sunlight interacts with the tiny molecules of gases in the atmosphere, such as nitrogen and oxygen. When sunlight enters the Earth's atmosphere, it encounters these molecules and scatters in all directions. The shorter, blue wavelengths are scattered more than the longer, red wavelengths, which is why we see blue light dominating our view. This scattering effect is known as Rayleigh scattering, named after the scientist who first described it. As a result of this process, the sky appears blue during the daytime when the sun is overhead. At sunrise and sunset, the sky can take on hues of red and orange because the sunlight has to travel through more of the Earth's atmosphere, which scatters the shorter wavelengths even more.

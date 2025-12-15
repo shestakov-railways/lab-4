@@ -1,0 +1,6 @@
+MODEL: mistral:7b
+TIME_SEC: 19.846
+
+The sky appears blue due to a process called Rayleigh scattering. As sunlight passes through Earth's atmosphere, smaller molecules like those of nitrogen and oxygen scatter short-wavelength light (blue and violet light) more than longer wavelengths (red, orange, and yellow). However, the human eye is more sensitive to blue light and less sensitive to violet light. Moreover, sunlight reaches us with less violet light because it gets scattered out of our line of sight before reaching us. As a result, the sky appears blue to us.
+
+During sunrise and sunset, the angle at which the sun's rays reach us is lower, causing them to pass through more of Earth's atmosphere, allowing longer wavelengths like red and orange to be scattered out, resulting in the beautiful hues we see during these times of day.
